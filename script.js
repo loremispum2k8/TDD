@@ -62,4 +62,20 @@ function caesarCipher(string,shift){
 
 }
 
-module.exports = { cap, reverse, calculator, caesarCipher};
+function analyzeArray(arr){
+        let sum = arr.reduce((sum,item)=>sum+item,0)
+
+        let average = sum / arr.length
+        let min = Math.min(...arr)
+        let max = Math.max(...arr)
+        let length = arr.length
+        
+        return {
+                average,
+                min,
+                max,
+                length
+        }
+}
+
+module.exports = { cap, reverse, calculator, caesarCipher, analyzeArray};

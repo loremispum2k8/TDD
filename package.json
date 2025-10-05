@@ -1,0 +1,23 @@
+{
+  "name": "tdd",
+  "version": "1.0.0",
+  "main": "script.js",
+  "scripts": {
+    "test": "JEST",
+    "watch":"jest --watch script.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/loremispum2k8/TDD.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/loremispum2k8/TDD/issues"
+  },
+  "homepage": "https://github.com/loremispum2k8/TDD#readme",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
